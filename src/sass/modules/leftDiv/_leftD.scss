@@ -1,0 +1,123 @@
+.container {
+    .leftD {
+        .topLeft {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+
+            .firstTop {
+                background-color: $colorpurple;
+                border-radius: 12px;
+                padding: 10px;
+                height: 50vh;
+                width: 40vw;
+
+                .profile {
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+
+                }
+            }
+
+            .secTop {
+                background-color: $colorgray;
+                border-radius: 12px;
+                padding: 10px;
+                height: 50vh;
+                width: 30vw;
+
+                .profileT {
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+
+                }
+            }
+        }
+
+        .downLeft {
+            display: flex;
+            gap: 20px;
+
+            .firstDown {
+
+                background-color: white;
+                border-radius: 12px;
+                padding: 10px;
+                height: 50vh;
+                width: 30vw;
+
+
+
+                .profileD {
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+
+                }
+
+                p,
+                h2 {
+                    color: rgb(19, 19, 19);
+                }
+            }
+
+            .secDown {
+                background-color: $colordB;
+                border-radius: 12px;
+                padding: 10px;
+                height: 50vh;
+                width: 40vw;
+                .profileQ{
+                    display: flex;
+                    align-items: center;
+                    gap: 20px ;
+                }
+            }
+        }
+    }
+}
+
+// .container .leftD .topLeft .firstTop
+@media (max-width:425px) {
+    .container {
+        .leftD {
+            .topLeft {
+                display: flex;
+                flex-direction: column;
+
+                .firstTop {
+                    width: 80vw;
+                    height: 73vh;
+                }
+
+                .secTop {
+                    width: 80vw;
+                    height: 50vh;
+                }
+
+            }
+
+            .downLeft {
+
+                display: flex;
+                flex-direction: column;
+
+                .firstDown {
+                    width: 80vw;
+                }
+
+                .secDown {
+                    width: 80vw;
+                    height: 85vh;
+                }
+
+
+            }
+        }
+    }
+
+
+}
+

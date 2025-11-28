@@ -1,0 +1,131 @@
+body {
+  background-color: lightgray;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  padding: 20px;
+}
+.container img {
+  border-radius: 50%;
+}
+.container h2 {
+  color: white;
+}
+.container p {
+  color: rgb(200, 198, 198);
+}
+
+@media (max-width: 425px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: 100vh;
+  }
+}
+.container .leftD .topLeft {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.container .leftD .topLeft .firstTop {
+  background-color: rgb(102, 5, 168);
+  border-radius: 12px;
+  padding: 10px;
+  height: 50vh;
+  width: 40vw;
+}
+.container .leftD .topLeft .firstTop .profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.container .leftD .topLeft .secTop {
+  background-color: rgb(99, 98, 98);
+  border-radius: 12px;
+  padding: 10px;
+  height: 50vh;
+  width: 30vw;
+}
+.container .leftD .topLeft .secTop .profileT {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.container .leftD .downLeft {
+  display: flex;
+  gap: 20px;
+}
+.container .leftD .downLeft .firstDown {
+  background-color: white;
+  border-radius: 12px;
+  padding: 10px;
+  height: 50vh;
+  width: 30vw;
+}
+.container .leftD .downLeft .firstDown .profileD {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.container .leftD .downLeft .firstDown p,
+.container .leftD .downLeft .firstDown h2 {
+  color: rgb(19, 19, 19);
+}
+.container .leftD .downLeft .secDown {
+  background-color: rgb(1, 1, 87);
+  border-radius: 12px;
+  padding: 10px;
+  height: 50vh;
+  width: 40vw;
+}
+.container .leftD .downLeft .secDown .profileQ {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+@media (max-width: 425px) {
+  .container .leftD .topLeft {
+    display: flex;
+    flex-direction: column;
+  }
+  .container .leftD .topLeft .firstTop {
+    width: 80vw;
+    height: 73vh;
+  }
+  .container .leftD .topLeft .secTop {
+    width: 80vw;
+    height: 50vh;
+  }
+  .container .leftD .downLeft {
+    display: flex;
+    flex-direction: column;
+  }
+  .container .leftD .downLeft .firstDown {
+    width: 80vw;
+  }
+  .container .leftD .downLeft .secDown {
+    width: 80vw;
+    height: 85vh;
+  }
+}
+.container .rightD {
+  background-color: white;
+  border-radius: 12px;
+  padding: 15px;
+  height: 104vh;
+}
+.container .rightD p,
+.container .rightD h2 {
+  color: rgb(19, 19, 19);
+}
+.container .rightD .profileA {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/*# sourceMappingURL=app.css.map */
